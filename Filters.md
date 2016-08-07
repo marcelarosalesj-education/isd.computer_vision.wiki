@@ -6,7 +6,7 @@ http://www.idlcoyote.com/ip_tips/sharpen.html
 ### Edge Detection
 - Gradient operators
 - Canny edge detectors
-- Laplacian detectors
+- Laplacian detectors  
 http://www.swarthmore.edu/NatSci/mzucker1/e27_s2015/filter-slides.pdf
 
 ### Morfología binaria
