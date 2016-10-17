@@ -5,6 +5,11 @@ http://stackoverflow.com/questions/23559925/how-do-i-use-install-viz-in-opencv
 http://stackoverflow.com/questions/31170869/cmake-cant-find-open-gl-for-vtk-in-ubuntu  
 http://answers.opencv.org/question/32502/opencv-249-viz-module-not-there/  
 
+Problems:  
+1. Requested modules not available:vtkRenderingOpenGL  
+https://github.com/opencv/opencv/issues/6180
+
+
 ## For OpenCV
 cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local -D INSTALL_C_EXAMPLES=ON -D INSTALL_PYTHON_EXAMPLES=ON -D BUILD_PYTHON_SUPPORT=ON –D WITH_VTK=ON -D VTK_DIR = /path-to-vtk-build-directory/ -D OPENCV_EXTRA_MODULES_PATH=/opencv_contrib/modules -D BUILD_EXAMPLES=ON ..  
 
