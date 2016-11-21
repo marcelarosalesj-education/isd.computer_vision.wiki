@@ -24,4 +24,9 @@ http://milq.github.io/install-opencv-ubuntu-debian/
 Also consider installing these:  
 Build-essential
 Libopencv-dev
-Libsdl1.2-dev
+Libsdl1.2-dev  
+
+
+## OpenCV is in:  
+pkg-config --cflags opencv  
+pkg-config --libs opencv  
