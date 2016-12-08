@@ -31,6 +31,6 @@ Libsdl1.2-dev
 pkg-config --cflags opencv  
 pkg-config --libs opencv  
   
-## Kinect Libreenect  
+## Kinect Libfreenect  
 http://www.askaswiss.com/2016/01/how-to-install-opencv-3-1-python-ubuntu-14-04.html  
 http://cyberalaska.cs.uaf.edu/blogs/archives/268  
