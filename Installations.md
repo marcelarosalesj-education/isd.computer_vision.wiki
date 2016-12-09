@@ -34,3 +34,10 @@ pkg-config --libs opencv
 ## Kinect Libfreenect  
 http://www.askaswiss.com/2016/01/how-to-install-opencv-3-1-python-ubuntu-14-04.html  
 http://cyberalaska.cs.uaf.edu/blogs/archives/268  
+
+  
+  
+WA:  
+https://github.com/opencv/opencv_contrib/issues/618  
+https://github.com/opencv/opencv/issues/6016  
+
