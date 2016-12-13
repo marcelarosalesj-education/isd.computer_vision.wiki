@@ -7,7 +7,9 @@ http://answers.opencv.org/question/32502/opencv-249-viz-module-not-there/
 
 Problems:  
 1. Requested modules not available:vtkRenderingOpenGL  
-https://github.com/opencv/opencv/issues/6180
+https://github.com/opencv/opencv/issues/6180  
+2. Problem with libvtkcommoncore   
+http://stackoverflow.com/questions/39003941/vtk-install-error-cannot-find-libvtkcommoncore-6-3-so-1  
 
 
 ## For OpenCV
