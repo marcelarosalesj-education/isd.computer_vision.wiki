@@ -15,5 +15,5 @@ http://askubuntu.com/questions/491067/eigen-installation-seemed-to-work-but-i-st
 https://github.com/ceres-solver/ceres-solver  
 
 # Errors and Workarounds  
-https://www.bountysource.com/issues/31691001-sfm-dependencies-are-not-found-eigen  
-
+dependencies not found: https://www.bountysource.com/issues/31691001-sfm-dependencies-are-not-found-eigen  
+reconstruct not declared in this scope: https://github.com/opencv/opencv_contrib/issues/476  
