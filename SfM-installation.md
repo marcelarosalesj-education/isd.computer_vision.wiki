@@ -17,3 +17,4 @@ https://github.com/ceres-solver/ceres-solver
 # Errors and Workarounds  
 dependencies not found: https://www.bountysource.com/issues/31691001-sfm-dependencies-are-not-found-eigen  
 reconstruct not declared in this scope: https://github.com/opencv/opencv_contrib/issues/476  
+sfm build error: https://github.com/opencv/opencv_contrib/issues/572  (this didn't help me actually. I think I solved this error reinstalling ceres with the right eigen version.)
