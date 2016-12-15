@@ -7,10 +7,10 @@ Notice versions required! Since I build eigen 3.2.6 because apt-get only install
 http://eigen.tuxfamily.org/index.php?title=Main_Page  
 Other versions: https://bitbucket.org/eigen/eigen/downloads?tab=tags  
 Eigen Installation Commands & Build the library:    
-> cd ~/Downloads
-> tar xzf eigen-eigen-5097c01bcdc4.tar.bz2
-> mv eigen-eigen-5097c01bcdc4 eigen3
-> sudo cp -r eigen3 /usr/include/
+> cd ~/Downloads  
+> tar xzf eigen-eigen-5097c01bcdc4.tar.bz2  
+> mv eigen-eigen-5097c01bcdc4 eigen3  
+> sudo cp -r eigen3 /usr/include/  
 Based on this link and own experience: http://askubuntu.com/questions/250001/how-do-i-install-eigen2  
 
 Compile: g++ -std=c++11 -I/usr/include/eigen3 first_eigen.cpp -o my_exec  
