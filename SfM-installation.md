@@ -1,0 +1,19 @@
+## INSTRUCTIONS  
+http://docs.opencv.org/3.1.0/db/db8/tutorial_sfm_installation.html  
+Notice versions required! Since I build eigen 3.2.6 because apt-get only installed 3.2.0 (and sfm needs at least 3.2.2) I needed to add this when building ceres-solver: cmake -D EIGEN_INCLUDE_DIR=/usr/include/ ..    
+
+
+# Eigen Library  
+http://eigen.tuxfamily.org/index.php?title=Main_Page  
+Build the library: http://askubuntu.com/questions/250001/how-do-i-install-eigen2  
+Other versions: https://bitbucket.org/eigen/eigen/downloads?tab=tags  
+
+Compile: g++ -std=c++11 -I/usr/include/eigen3 first_eigen.cpp -o my_exec  
+http://askubuntu.com/questions/491067/eigen-installation-seemed-to-work-but-i-still-cant-make-eigen-work    
+
+# Ceres-solver Library  
+https://github.com/ceres-solver/ceres-solver  
+
+# Errors and Workarounds  
+https://www.bountysource.com/issues/31691001-sfm-dependencies-are-not-found-eigen  
+
