@@ -17,4 +17,5 @@ https://github.com/ceres-solver/ceres-solver
 # Errors and Workarounds  
 dependencies not found: https://www.bountysource.com/issues/31691001-sfm-dependencies-are-not-found-eigen  
 reconstruct not declared in this scope: https://github.com/opencv/opencv_contrib/issues/476  
-sfm build error: https://github.com/opencv/opencv_contrib/issues/572  (this didn't help me actually. I think I solved this error reinstalling ceres with the right eigen version.)
+sfm build error: https://github.com/opencv/opencv_contrib/issues/572  (this didn't help me actually. I think I solved this error reinstalling ceres with the right eigen version.)  
+Doesn't find MatrixFunctions: http://stackoverflow.com/questions/30992759/building-opencv-fail-on-qiana (Neither do I :c ) 
