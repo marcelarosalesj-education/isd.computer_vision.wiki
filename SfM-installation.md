@@ -39,3 +39,8 @@ dependencies not found: https://www.bountysource.com/issues/31691001-sfm-depende
 reconstruct not declared in this scope: https://github.com/opencv/opencv_contrib/issues/476  
 sfm build error: https://github.com/opencv/opencv_contrib/issues/572  (this didn't help me actually. I think I solved this error reinstalling ceres with the right eigen version.)  
 Doesn't find MatrixFunctions: http://stackoverflow.com/questions/30992759/building-opencv-fail-on-qiana (Note that when copying the eigen library it's required to copy the whole downloaded folder)   
+  
+  
+# OpenCV  
+With every change I needed to rebuild OpenCV with this flags:  
+cmake -D WITH_TBB=ON -D WITH_V4L=ON -D INSTALL_C_EXAMPLES=OFF -D INSTALL_PYTHON_EXAMPLES=ON -D BUILD_EXAMPLES=ON -D WITH_QT=OFF -D WITH_OPENGL=ON -D OPENCV_EXTRA_MODULES_PATH=~/opencv_contrib/modules -D WITH_VTK=ON -D BUILD_SHARED_LIBS=OFF -D EIGEN_INCLUDE_DIR=/usr/include/eigen3 ..
