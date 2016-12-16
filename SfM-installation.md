@@ -1,4 +1,4 @@
-# SfM Instructions  
+## SfM Instructions  
 Here: http://docs.opencv.org/3.1.0/db/db8/tutorial_sfm_installation.html  
 
 Requirements:  
