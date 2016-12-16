@@ -1,44 +1,54 @@
 ## INSTRUCTIONS  
-http://docs.opencv.org/3.1.0/db/db8/tutorial_sfm_installation.html  
-Notice versions required! Since I downloaded eigen 3.2.7 because apt-get always installed 3.2.0 (and sfm needs at least 3.2.2) I needed to add this when building ceres-solver: cmake -D EIGEN_INCLUDE_DIR=/usr/include/ ..    
+Here: http://docs.opencv.org/3.1.0/db/db8/tutorial_sfm_installation.html  
 
-Commands to install ceres:   
-> git clone https://ceres-solver.googlesource.com/ceres-solver  
-> cd ceres-solver  
-> mkdir build && cd build  
-> cmake -D EIGEN_INCLUDE_DIR=/usr/include/eigen3 ..  
-> make -j4   
-> make test  
-> sudo make install    
+Requirements:  
+- Eigen 3.2.2 or later. Required  
+- GLog 0.3.1 or later. Required  
+- GFlags. Required  
+- Ceres Solver  
 
-
+*Notice versions required!*  
+  
 # Eigen Library  
-http://eigen.tuxfamily.org/index.php?title=Main_Page  
-Other versions: https://bitbucket.org/eigen/eigen/downloads?tab=tags    
-
+Main Page: http://eigen.tuxfamily.org/index.php?title=Main_Page  
+Other versions source code: https://bitbucket.org/eigen/eigen/downloads?tab=tags    
+  
+I had to download and compile eigen 3.2.8 because apt-get always installed 3.2.0 (and sfm needs at least 3.2.2)  
+  
 Eigen Installation Commands & Build the library:  
 > cd ~/Downloads  
 > tar xzf eigen-eigen-5097c01bcdc4.tar.bz2  
-> mv eigen-eigen-5097c01bcdc4 eigen3  
-> cd eigen3  
+> cd eigen-eigen-5097c01bcdc4  
 > mkdir build  
 > cd build  
-> cmake -D CMAKE_INSTALL_PREFIX=/usr ..  
+> cmake ..  
 > sudo make install  
-Based (just a little) on this link and own experience: http://askubuntu.com/questions/250001/how-do-i-install-eigen2  
-At the end I installed Eigen as the INSTALL document in the folder.
+  
+Based (just a little) on this link and own experiences: http://askubuntu.com/questions/250001/how-do-i-install-eigen2  
+Anyway, I installed Eigen following the INSTALL instructions in the folder.  
 
-Compile: g++ -std=c++11 -I/usr/include/eigen3 first_eigen.cpp -o my_exec  
+Compile using eigen library: g++ -std=c++11 -I/usr/include/eigen3 first_eigen.cpp -o my_exec  
 http://askubuntu.com/questions/491067/eigen-installation-seemed-to-work-but-i-still-cant-make-eigen-work    
 
 # Ceres-solver Library  
 https://github.com/ceres-solver/ceres-solver  
 
+Commands to install ceres:   
+> git clone https://ceres-solver.googlesource.com/ceres-solver  
+> cd ceres-solver  
+> mkdir build && cd build  
+> cmake ..  
+> make -j4   
+> make test  
+> sudo make install    
+  
+Following these instructions ceres and eigen3 are installed in /usr/local/include  
+  
 # Errors and Workarounds  
-dependencies not found: https://www.bountysource.com/issues/31691001-sfm-dependencies-are-not-found-eigen  
-reconstruct not declared in this scope: https://github.com/opencv/opencv_contrib/issues/476  
-sfm build error: https://github.com/opencv/opencv_contrib/issues/572  (this didn't help me actually. I think I solved this error reinstalling ceres with the right eigen version.)  
-Doesn't find MatrixFunctions: http://stackoverflow.com/questions/30992759/building-opencv-fail-on-qiana (Note that when copying the eigen library it's required to copy the whole downloaded folder)   
+- Dependencies not found: https://www.bountysource.com/issues/31691001-sfm-dependencies-are-not-found-eigen  
+- Reconstruct not declared in this scope: https://github.com/opencv/opencv_contrib/issues/476  
+- SfM build error: https://github.com/opencv/opencv_contrib/issues/572  (this didn't help me actually. I still don't know how to solve this error.)  
+- Doesn't find MatrixFunctions: http://stackoverflow.com/questions/30992759/building-opencv-fail-on-qiana (Note that when copying the eigen library it's required to copy the whole downloaded folder)   
   
   
 # OpenCV  
