@@ -1,4 +1,4 @@
-## INSTRUCTIONS  
+# INSTRUCTIONS  
 Here: http://docs.opencv.org/3.1.0/db/db8/tutorial_sfm_installation.html  
 
 Requirements:  
@@ -9,7 +9,7 @@ Requirements:
 
 *Notice versions required!*  
   
-# Eigen Library  
+## Eigen Library  
 Main Page: http://eigen.tuxfamily.org/index.php?title=Main_Page  
 Other versions source code: https://bitbucket.org/eigen/eigen/downloads?tab=tags    
   
@@ -30,7 +30,7 @@ Anyway, I installed Eigen following the INSTALL instructions in the folder.
 Compile using eigen library: g++ -std=c++11 -I/usr/include/eigen3 first_eigen.cpp -o my_exec  
 http://askubuntu.com/questions/491067/eigen-installation-seemed-to-work-but-i-still-cant-make-eigen-work    
 
-# Ceres-solver Library  
+## Ceres-solver Library  
 https://github.com/ceres-solver/ceres-solver  
 
 Commands to install ceres:   
@@ -44,13 +44,13 @@ Commands to install ceres:
   
 Following these instructions ceres and eigen3 are installed in /usr/local/include  
   
-# Errors and Workarounds  
+## Errors and Workarounds  
 - Dependencies not found: https://www.bountysource.com/issues/31691001-sfm-dependencies-are-not-found-eigen  
 - Reconstruct not declared in this scope: https://github.com/opencv/opencv_contrib/issues/476  
 - SfM build error: https://github.com/opencv/opencv_contrib/issues/572  (this didn't help me actually. I still don't know how to solve this error.)  
 - Doesn't find MatrixFunctions: http://stackoverflow.com/questions/30992759/building-opencv-fail-on-qiana (Note that when copying the eigen library it's required to copy the whole downloaded folder)   
   
   
-# OpenCV  
+## OpenCV  
 With every change I needed to rebuild OpenCV with this flags:  
 cmake -D WITH_TBB=ON -D WITH_V4L=ON -D INSTALL_C_EXAMPLES=OFF -D INSTALL_PYTHON_EXAMPLES=ON -D BUILD_EXAMPLES=ON -D WITH_QT=OFF -D WITH_OPENGL=ON -D OPENCV_EXTRA_MODULES_PATH=~/opencv_contrib/modules -D WITH_VTK=ON -D BUILD_SHARED_LIBS=OFF -D EIGEN_INCLUDE_DIR=/usr/include/eigen3 ..
