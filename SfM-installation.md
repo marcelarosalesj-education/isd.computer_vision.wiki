@@ -9,6 +9,9 @@ Requirements:
 
 *Notice versions required!*  
   
+## Install Eigen, GLog, GFlags with apt-get  
+> sudo apt-get install libeigen3-dev libgflags-dev libgoogle-glog-dev
+    
 ## Eigen Library  
 Main Page: http://eigen.tuxfamily.org/index.php?title=Main_Page  
 Other versions source code: https://bitbucket.org/eigen/eigen/downloads?tab=tags    
@@ -29,6 +32,20 @@ Anyway, I installed Eigen following the INSTALL instructions in the folder.
 
 Compile using eigen library: g++ -std=c++11 -I/usr/include/eigen3 first_eigen.cpp -o my_exec  
 http://askubuntu.com/questions/491067/eigen-installation-seemed-to-work-but-i-still-cant-make-eigen-work    
+  
+  
+## Glog Compile  
+Useful link: http://yulearning.blogspot.mx/2015/01/caffe-deep-learning-framework.html   
+
+Download the latest release from: https://github.com/google/glog/releases  
+> tar zxvf glog-0.3.4.tar.gz  
+> cd glog-0.3.4  
+> ./configure  
+> make  
+> sudo make install  
+  
+  
+## GFlags  
 
 ## Ceres-solver Library  
 https://github.com/ceres-solver/ceres-solver  
