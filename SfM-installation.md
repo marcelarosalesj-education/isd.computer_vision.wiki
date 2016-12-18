@@ -67,7 +67,9 @@ Following these instructions ceres and eigen3 are installed in /usr/local/includ
 - SfM build error: https://github.com/opencv/opencv_contrib/issues/572  (this didn't help me actually. I still don't know how to solve this error.)  
 - Doesn't find MatrixFunctions: http://stackoverflow.com/questions/30992759/building-opencv-fail-on-qiana (Note that when copying the eigen library it's required to copy the whole downloaded folder)   
 - check comments: https://www.youtube.com/watch?v=Il31rop9uKo  
-  
+- https://github.com/opencv/opencv_contrib/issues/476  
+- http://stackoverflow.com/questions/35690411/why-can-i-only-install-some-modules-from-opencv-after-make-install/35691005  
+
   
 ## OpenCV  
 With every change I needed to rebuild OpenCV with this flags:  
