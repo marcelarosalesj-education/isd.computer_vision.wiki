@@ -50,10 +50,6 @@ Download the latest release from: https://github.com/google/glog/releases
 ## Ceres-solver Library  
 https://github.com/ceres-solver/ceres-solver  
 
-  
-cmake -D CMAKE_BUILD_TYPE=RELEASE -D WITH_TBB=ON -D WITH_V4L=ON -D WITH_EIGEN=ON -D WITH_IPP=ON -D ENABLE_AVX=ON -D INSTALL_C_EXAMPLES=OFF -D INSTALL_PYTHON_EXAMPLES=ON -D WITH_QT=OFF -D WITH_OPENGL=ON -D WITH_OPENCL=ON -D OPENCV_EXTRA_MODULES_PATH=/home/marcela/opencv_contrib/modules -D WITH_VTK=ON -D VTK_DIR=/home/marcela/VTK/build/ -D BUILD_SHARED_LIBS=OFF -D WITH_CUDA=OFF -D BUILD_TIFF=ON -D BUILD_opencv_java=OFF  -D BUILD_TESTS=OFF -D BUILD_PERF_TESTS=OFF -D CMAKE_CXX_FLAGS="-std=c++11" -DCERES_FOUND=1 -D CMAKE_INSTALL_PREFIX=/usr/local -D BUILD_EXAMPLES=OFF ..
-
-
 Commands to install ceres:   
 > git clone https://ceres-solver.googlesource.com/ceres-solver  
 > cd ceres-solver  
