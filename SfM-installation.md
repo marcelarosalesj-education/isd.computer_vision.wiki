@@ -73,4 +73,9 @@ Following these instructions ceres and eigen3 are installed in /usr/local/includ
   
 ## OpenCV  
 With every change I needed to rebuild OpenCV with this flags:  
-cmake -D WITH_TBB=ON -D WITH_V4L=ON -D INSTALL_C_EXAMPLES=OFF -D INSTALL_PYTHON_EXAMPLES=ON -D BUILD_EXAMPLES=ON -D WITH_QT=OFF -D WITH_OPENGL=ON -D OPENCV_EXTRA_MODULES_PATH=~/opencv_contrib/modules -D WITH_VTK=ON -D BUILD_SHARED_LIBS=OFF -D EIGEN_INCLUDE_DIR=/usr/include/eigen3 ..
+cmake -D WITH_TBB=ON -D WITH_V4L=ON -D INSTALL_C_EXAMPLES=OFF -D INSTALL_PYTHON_EXAMPLES=ON -D BUILD_EXAMPLES=ON -D WITH_QT=OFF -D WITH_OPENGL=ON -D OPENCV_EXTRA_MODULES_PATH=~/opencv_contrib/modules -D WITH_VTK=ON -D BUILD_SHARED_LIBS=OFF -D EIGEN_INCLUDE_DIR=/usr/include/eigen3 ..  
+  
+  
+Ceres-solver reconstruct not in scope error:  
+http://qiita.com/ChaoticActivity/items/178d23508b92a09e59ea  
+  
